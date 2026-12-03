@@ -56,7 +56,7 @@ exports.signup = async (req, res) => {
             email: email.toLowerCase().trim(),
             name,
             password: hashedPassword,
-            role: 'moderator' 
+            role: 'commuter' 
         });
 
         return res.status(201).json({
